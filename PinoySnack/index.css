@@ -1,0 +1,49 @@
+body {
+  background: #f8f1e4;
+  font-family: 'Poppins', sans-serif;
+  color: #5a4634; 
+}
+
+h1 {
+  color: #b08968; 
+}
+
+.snack-card {
+  background: #fff8f0; 
+  border: 1px solid #d8bfa3;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.3s;
+}
+
+.snack-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px #d3bfa6;
+}
+
+.snack-card img {
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.btn-nude {
+  background-color: #c49a77;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.btn-nude:hover {
+  background-color: #a67c52;
+}
+
+input.form-control {
+  border: 1px solid #d2b48c;
+  background-color: #fffaf3;
+  color: #5a4634;
+}
+
+input.form-control:focus {
+  border-color: #b08968;
+  box-shadow: 0 0 0 2px #dec7a2;
+}
